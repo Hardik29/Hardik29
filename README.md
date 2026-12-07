@@ -1,39 +1,24 @@
-
-
-<!---
-- 👋 Hi, I’m @Hardik29
-- 👀 I’m interested in FrontEnd_UI/UX and web3.js
-- 🌱 I’m currently learning React
-- 💞️ I’m looking to collaborate on REact
-- 📫 How to reach me Singhhardik14@gmail.com
-Hardik29/Hardik29 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
 <h2>Hey 👋, I'm Hardik Singh</h2>
-
-
-<br />
-
- [![Gmail Badge](https://img.shields.io/badge/-Hardik%20Singh-e54448?style=flat&logo=Gmail&logoColor=white)](mailto:singhhardik14@gmail.com) &nbsp; [![Linkedin Badge](https://img.shields.io/badge/-Hardik%20Singh-blue?style=flat&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/hardik-singh-36ba06195/)
-
+ 
+**Data Engineer** based in Bengaluru, India. I build data pipelines and data platforms on **Microsoft Azure** and **Microsoft Fabric**.
+ 
+[![Gmail Badge](https://img.shields.io/badge/-Hardik%20Singh-e54448?style=flat&logo=Gmail&logoColor=white)](mailto:singhhardik14@gmail.com) &nbsp; [![Linkedin Badge](https://img.shields.io/badge/-Hardik%20Singh-blue?style=flat&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/hardik-singh-36ba06195/)
+ 
 <ul>
-<li>🧐 I am currently learning about <strong>FrontEND</strong> ,<strong>UI/UX</strong> and web3.js .</li> 
-<li>👨‍💻 Most of my projects are available on <a href="https://github.com/Hardik29">Github</a>.</li>
-<!-- <li>📝 I regulary write articles on <a href="">my blog</a>.</li> -->
-
-<!-- <li>💬 Ping me about <strong>Web development, Security, and Blockchain</strong>.</li><li>📙 Check out my <a href="">resume</a>.</li> -->
-<!-- <li>Striving to maintain the perfect balance between `It doesn't work...! Why?` vs `It works...! Why?`.</li> -->
+<li>💼 Data Engineer at <strong>Metyis</strong> (since Oct 2025). Before that, Data Engineer at <strong>Cognizant</strong> (2022–2025).</li>
+<li>🏅 <strong>Databricks Certified Professional Data Engineer</strong></li>
+<li>🛠️ I work on ETL/ELT pipelines, Lakehouse and Warehouse design, KQL / Eventhouse, SAP S/4HANA data integration, and data models for Power BI.</li>
+<li>🎓 B.Tech in Computer Science, Dayananda Sagar College of Engineering</li>
+<li>👨‍💻 My projects are on <a href="https://github.com/Hardik29">GitHub</a>.</li>
 </ul>
 <br/>
-
-Category                 | Values
--------------------------|------
-Languages         | [![C](https://img.shields.io/static/v1?style=flat&message=C&color=555555&logo=C&logoColor=A8B9CC&label=)]() [![Html+CSS+Javascript Badge](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=Javascript&logoColor=white)]() [![Python](https://img.shields.io/static/v1?style=flat&message=Python&color=3776AB&logo=Python&logoColor=FFFFFF&label=)]() 
-Tools / Frameworks         | [![Bootstrap](https://img.shields.io/static/v1?flat&message=Bootstrap&color=7952B3&logo=Bootstrap&logoColor=FFFFFF&label=)]() [![CSS3](https://img.shields.io/static/v1?style=flat&message=CSS3&color=1572B6&logo=CSS3&logoColor=FFFFFF&label=)]() [![Git](https://img.shields.io/static/v1?style=flat&message=Git&color=F05032&logo=Git&logoColor=FFFFFF&label=)]() [![GitHub](https://img.shields.io/static/v1?style=flat&message=GitHub&color=181717&logo=GitHub&logoColor=FFFFFF&label=)]()  [![React.js](https://img.shields.io/badge/-React.js-05CDDF?style=flat&logo=React&logoColor=white)]() [![Tailwind CSS](https://img.shields.io/static/v1?style=flat&message=Tailwind+CSS&color=38B2AC&logo=Tailwind+CSS&logoColor=FFFFFF&label=)]()  [![GIMP](https://img.shields.io/static/v1?style=flat&message=GIMP&color=5C5543&logo=GIMP&logoColor=FFFFFF&label=)]()
-
-
+ 
+Category | Values
+---------|------
+Languages | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=Python&logoColor=white) ![SQL](https://img.shields.io/badge/-SQL-4479A1?style=flat) ![KQL](https://img.shields.io/badge/-KQL-0078D4?style=flat) ![PySpark](https://img.shields.io/badge/-PySpark-E25A1C?style=flat&logo=Apache%20Spark&logoColor=white)
+Cloud & Platforms | ![Azure](https://img.shields.io/badge/-Microsoft%20Azure-0078D4?style=flat) ![Fabric](https://img.shields.io/badge/-Microsoft%20Fabric-117865?style=flat) ![Databricks](https://img.shields.io/badge/-Databricks-FF3621?style=flat&logo=Databricks&logoColor=white)
+Data Tools | ![ADF](https://img.shields.io/badge/-Azure%20Data%20Factory-0078D4?style=flat) ![Azure SQL](https://img.shields.io/badge/-Azure%20SQL-0078D4?style=flat) ![SQL Server](https://img.shields.io/badge/-SQL%20Server-CC2927?style=flat) ![SAP](https://img.shields.io/badge/-SAP%20S%2F4HANA-0FAAFF?style=flat&logo=SAP&logoColor=white) ![Power BI](https://img.shields.io/badge/-Power%20BI-F2C811?style=flat&logoColor=black)
+DevOps | ![Azure DevOps](https://img.shields.io/badge/-Azure%20DevOps-0078D7?style=flat) ![Git](https://img.shields.io/badge/-Git-F05032?style=flat&logo=Git&logoColor=white) ![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat&logo=GitHub&logoColor=white)
+ 
 <br />
-
-
-   
-
+ 
