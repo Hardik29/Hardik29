@@ -6,7 +6,6 @@
  
 <ul>
 <li>💼 Data Engineer at <strong>Metyis</strong> (since Oct 2025). Before that, Data Engineer at <strong>Cognizant</strong> (2022–2025).</li>
-<li>🏅 <strong>Databricks Certified Professional Data Engineer</strong></li>
 <li>🛠️ I work on ETL/ELT pipelines, Lakehouse and Warehouse design, KQL / Eventhouse, SAP S/4HANA data integration, and data models for Power BI.</li>
 <li>🎓 B.Tech in Computer Science, Dayananda Sagar College of Engineering</li>
 <li>👨‍💻 My projects are on <a href="https://github.com/Hardik29">GitHub</a>.</li>
